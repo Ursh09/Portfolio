@@ -34,48 +34,30 @@ const INFO = {
 
 	projects: [
 		{
-			title: "Project 1",
+			title: "TPG",
 			description:
-				"Lorem ipsum dolor sit amet. Et incidunt voluptatem ex tempore repellendus qui dicta nemo sit deleniti minima.",
-			logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos/src/javascript/javascript.png",
-			linkText: "View Project",
-			link: "https://github.com",
+				"My TPG app puts your TPG account in the palm of your hand, including our latest mobile and wireless broadband plans. User-friendly, simplified and easily accessible, My TPG gives you greater control of all your TPG services on-the-go.",
+			logo: "../TPG.webp",
+			linkText: "View App",
+			link: "https://play.google.com/store/apps/details?id=com.tpg.dev&hl=en_IN",
 		},
 
 		{
-			title: "Project 2",
+			title: "CULP APP",
 			description:
-				"Lorem ipsum dolor sit amet. Et incidunt voluptatem ex tempore repellendus qui dicta nemo sit deleniti minima.",
-			logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos/src/python/python.png",
-			linkText: "View Project",
-			link: "https://github.com",
+				"A smart learning app for kids featuring an AI-powered tutor, interactive lessons, quizzes, animations, and personalized learning paths. Built with React Native, GraphQL, and WebSockets for real-time interactions.",
+			logo: "../CREO.webp",
+			linkText: "View APP",
+			link: "https://play.google.com/store/apps/details?id=com.culpmobile&hl=en",
 		},
 
 		{
-			title: "Project 3",
+			title: "RAINN",
 			description:
-				"Lorem ipsum dolor sit amet. Et incidunt voluptatem ex tempore repellendus qui dicta nemo sit deleniti minima.",
-			logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos/src/html/html.png",
-			linkText: "View Project",
-			link: "https://github.com",
-		},
-
-		{
-			title: "Project 4",
-			description:
-				"Lorem ipsum dolor sit amet. Et incidunt voluptatem ex tempore repellendus qui dicta nemo sit deleniti minima.",
-			logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos/src/javascript/javascript.png",
-			linkText: "View Project",
-			link: "https://github.com",
-		},
-
-		{
-			title: "Project 5",
-			description:
-				"Lorem ipsum dolor sit amet. Et incidunt voluptatem ex tempore repellendus qui dicta nemo sit deleniti minima.",
-			logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos/src/javascript/javascript.png",
-			linkText: "View Project",
-			link: "https://github.com",
+				"The RAINN app gives survivors of sexual violence and their loved ones access to support, self-care tools and information to help manage the short- and long-term effects of sexual violence.",
+			logo: "../RAINN.webp",
+			linkText: "View APP",
+			link: "https://play.google.com/store/apps/details?id=org.rainn.app&hl=en_IN",
 		},
 	],
 };

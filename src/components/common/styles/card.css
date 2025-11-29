@@ -4,11 +4,13 @@
 	mix-blend-mode: normal;
 	border-radius: 20px;
 	outline: 2px solid #f4f4f5;
+	 width: 100%;
 }
 
 .card-container {
 	padding: 30px;
 	padding-bottom: 5px;
+	width: 100%;
 }
 
 .card-header {
